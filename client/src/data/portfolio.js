@@ -116,4 +116,59 @@ export const capstone = {
   },
 };
 
+export const featured = {
+  sticker: "★ Featured project",
+  meta: "FULL STACK WEB APP · 2026",
+  name: "Job Application Tracker",
+  summary:
+    "A job search tracker with a drag-and-drop Kanban board, automatic reminders and a funnel dashboard. React frontend backed by a RESTful Express API and MySQL.",
+  impact: [
+    "Built a **Kanban board with 9 stages** and drag-and-drop ordering, where every stage change is saved to a history log that powers a funnel dashboard.",
+    "Implemented **secure auth** (email verification, Google/GitHub OAuth) with per-user data isolation, covered by Jest and Supertest tests running in a **CI pipeline** on every push.",
+    "Designed a **14-table MySQL schema** with Knex migrations and indexes on the main queries, verified with EXPLAIN.",
+  ],
+  tags: ["React.js", "Tailwind CSS", "Express.js", "MySQL", "Knex.js", "JWT", "Jest", "Supertest"],
+  image: {
+    label: "job tracker screenshot",
+    src: "/images/job-tracker-board.png",
+    alt: "Job Application Tracker Kanban board",
+  },
+  links: { details: "/projects/job-tracker.html", live: "#", code: "#" },
+};
+
+export const projects = [
+  {
+    meta: "FULL STACK WEB APP",
+    name: "FlavorFind",
+    summary:
+      "A recipe discovery platform with ingredient-based search, user collections and built-in cooking timers. React frontend backed by a RESTful Node.js API.",
+    tags: ["React.js", "Express.js", "MongoDB", "Tailwind CSS", "Cloudinary", "JWT"],
+    tone: "sky",
+    image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
+    links: { details: "/projects/flavorfind.html", code: "#", live: "#" },
+  },
+  {
+    meta: "AI-POWERED WEB APP",
+    name: "ResuMatch",
+    summary:
+      "An AI resume screening tool that compares uploaded resumes against a job description, scores the match and generates a downloadable report. Uses Groq with Gemini as a fallback.",
+    tags: ["PHP", "JavaScript", "Tailwind CSS", "MySQL", "Groq API", "Gemini API", "Puppeteer"],
+    tone: "peach",
+    image: { src: "/images/resumatch-main-image.jpg", alt: "ResuMatch resume matching homepage" },
+    links: { details: "/projects/resumatch.html", code: "#", live: "#" },
+  },
+  {
+    meta: "FULL STACK CMS",
+    name: "DevBlog",
+    summary:
+      "A personal CMS blog platform with an admin dashboard for writing, managing and publishing posts in Markdown, served on a public-facing site.",
+    tags: ["React.js", "Zustand", "Express.js", "MySQL", "Tailwind CSS", "Cloudinary", "JWT"],
+    tone: "mint",
+    image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
+    links: { details: "/projects/devblog.html", code: "#", live: "#" },
+  },
+];
+
+export const moreProjectsHref = "https://github.com/your-username?tab=repositories";
+
 export const barcodePattern = [3,2,5,2,2,4,3,2,6,2,3,3,2,5,2,4,2,3,5,2,3,2,4,3,2,5,3,2,4,2];

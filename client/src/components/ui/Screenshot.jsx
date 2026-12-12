@@ -2,6 +2,7 @@ import { useRef } from "react";
 
 const tones = {
   sky: "bg-[repeating-linear-gradient(-45deg,var(--color-sky)_0_14px,#B5DBFF_14px_28px)]",
+  skySoft: "bg-[repeating-linear-gradient(-45deg,#C9E4FF_0_14px,#BBDDFF_14px_28px)]",
   peach: "bg-[repeating-linear-gradient(-45deg,var(--color-peach)_0_14px,#FFC4B8_14px_28px)]",
   lav: "bg-[repeating-linear-gradient(-45deg,#E2D0EC_0_14px,#D8C2E4_14px_28px)]",
   mint: "bg-[repeating-linear-gradient(-45deg,var(--color-mint)_0_14px,#CBE8D1_14px_28px)]",
