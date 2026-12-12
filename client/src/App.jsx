@@ -1,10 +1,14 @@
 import Hero from "./components/sections/Hero";
+import About from "./components/sections/About";
 
 export default function App() {
   return (
     <>
       <Hero />
-      {/* next sections go here */}
+      <main>
+        <About />
+        
+      </main>
     </>
   );
 }
