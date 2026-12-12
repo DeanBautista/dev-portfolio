@@ -88,4 +88,32 @@ export const experience = {
   ],
 };
 
+export const capstone = {
+  label: "CAPSTONE PROJECT",
+  name: "BulSU Space",
+  summary:
+    "A social platform for Bulacan State University's students, faculty and admin that also keeps the university connected with its alumni. Graduates keep their accounts after they leave, and can invite alumni who graduated before the system existed, so the alumni network grows on its own.",
+  badges: [
+    { icon: "compass", text: "Lead Developer" },
+    { icon: "timer", text: "2 semesters" },
+    { icon: "shield", text: "8 user types" },
+  ],
+  problem:
+    "The university had no single place for its community to connect, and no reliable way to keep track of alumni after graduation.",
+  role: "Lead developer. Owned the frontend build, the security rules and the authentication flow.",
+  impact: [
+    "Engineered responsive UI from design mockups in React and Tailwind across **6 platform views**.",
+    "Designed role-based Firestore security rules across **8 distinct user types**.",
+    "Implemented **MFA verification** with automated email delivery via Firebase Cloud Functions.",
+  ],
+  tags: ["React.js", "TypeScript", "Tailwind CSS", "Firebase", "Azure"],
+  detailsHref: "/capstone.html", // change to "/capstone" if you add a router
+  privateNote: "Repo private (university policy)",
+  image: {
+    label: "capstone screenshot",
+    src: "/images/bulsu-main-image.png",
+    alt: "BulSU Space student community dashboard",
+  },
+};
+
 export const barcodePattern = [3,2,5,2,2,4,3,2,6,2,3,3,2,5,2,4,2,3,5,2,3,2,4,3,2,5,3,2,4,2];
