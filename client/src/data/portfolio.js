@@ -127,7 +127,7 @@ export const featured = {
     "Implemented **secure auth** (email verification, Google/GitHub OAuth) with per-user data isolation, covered by Jest and Supertest tests running in a **CI pipeline** on every push.",
     "Designed a **14-table MySQL schema** with Knex migrations and indexes on the main queries, verified with EXPLAIN.",
   ],
-  tags: ["React.js", "Tailwind CSS", "Express.js", "MySQL", "Knex.js", "JWT", "Jest", "Supertest"],
+  tags: ["React.js", "Tailwind CSS", "Express.js", "MySQL", "Knex.js", "JWT", "Cloudinary", "Jest", "Supertest", "Postman"],
   image: {
     label: "job tracker screenshot",
     src: "/images/job-tracker-board.png",
@@ -142,7 +142,7 @@ export const projects = [
     name: "FlavorFind",
     summary:
       "A recipe discovery platform with ingredient-based search, user collections and built-in cooking timers. React frontend backed by a RESTful Node.js API.",
-    tags: ["React.js", "Express.js", "MongoDB", "Tailwind CSS", "Cloudinary", "JWT"],
+    tags: ["React.js", "Tailwind CSS", "Express.js", "MongoDB", "JWT", "Cloudinary", "Postman"],
     tone: "sky",
     image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
     links: { details: "/projects/flavorfind.html", code: "#", live: "#" },
@@ -162,12 +162,70 @@ export const projects = [
     name: "DevBlog",
     summary:
       "A personal CMS blog platform with an admin dashboard for writing, managing and publishing posts in Markdown, served on a public-facing site.",
-    tags: ["React.js", "Zustand", "Express.js", "MySQL", "Tailwind CSS", "Cloudinary", "JWT"],
+    tags: ["React.js", "Zustand", "Tailwind CSS", "Express.js", "MySQL", "JWT", "Cloudinary"],
     tone: "mint",
     image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
     links: { details: "/projects/devblog.html", code: "#", live: "#" },
   },
 ];
+
+export const stack = {
+  groups: [
+    {
+      title: "Frontend",
+      tag: "UI",
+      tone: "sky",
+      items: [
+        { name: "React.js", level: "daily" },
+        { name: "TypeScript", level: "daily" },
+        { name: "JavaScript (ES6+)", level: "daily" },
+        { name: "Tailwind CSS", level: "daily" },
+        { name: "Zustand", level: "used" },
+        { name: "HTML5 & CSS3", level: "daily" },
+      ],
+    },
+    {
+      title: "Backend",
+      tag: "API",
+      tone: "peach",
+      items: [
+        { name: "Node.js", level: "daily" },
+        { name: "Express.js", level: "daily" },
+        { name: "REST APIs", level: "daily" },
+        { name: "Knex.js", level: "used" },
+        { name: "PHP · Laravel", level: "used" },
+        { name: "Groq · Gemini APIs", level: "used" },
+      ],
+    },
+    {
+      title: "Data & Cloud",
+      tag: "DB · OPS",
+      tone: "lav",
+      items: [
+        { name: "MongoDB", level: "daily" },
+        { name: "MySQL", level: "daily" },
+        { name: "Firebase", level: "used" },
+        { name: "Cloudinary", level: "used" },
+        { name: "Vercel", level: "used" },
+        { name: "Azure · Aiven", level: "used" },
+      ],
+    },
+    {
+      title: "Tools",
+      tag: "WORKFLOW",
+      tone: "mint",
+      items: [
+        { name: "Git & GitHub", level: "daily" },
+        { name: "Postman", level: "daily" },
+        { name: "Docker", level: "used" },
+        { name: "Jest", level: "used" },
+        { name: "Supertest", level: "used" },
+        { name: "CI pipelines", level: "used" },
+      ],
+    },
+  ],
+  also: "Java · Python · C# · .NET",
+};
 
 export const moreProjectsHref = "https://github.com/your-username?tab=repositories";
 
