@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #F7F4EE;
+  --color-ink: #2B2D42;
+  --color-muted: #4F5068;
+  --color-peach: #FFB5A7;
+  --color-lav: #CDB4DB;
+  --color-sky: #A2D2FF;
+  --color-mint: #BDE0C4;
+  --color-card: #FFFDF8;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "DM Serif Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root { --pad: 6vw; }
+@media (max-width: 600px) { :root { --pad: 16px; } }
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-ink overflow-x-hidden; }
+  :focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; border-radius: 6px; }
+}
+
+@layer components {
+  .flip { perspective: 1400px; }
+  .flip-inner { transform-style: preserve-3d; transition: transform .75s cubic-bezier(.2,.9,.25,1.15); }
+  .flip.is-flipped .flip-inner { transform: rotateY(180deg); }
+  .face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .face-back { transform: rotateY(180deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .flip-inner { transition: none; }
+}
