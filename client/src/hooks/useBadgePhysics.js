@@ -95,6 +95,7 @@ export default function useBadgePhysics() {
     let raf;
     let last = performance.now();
     const t0 = last;
+    const landing = setTimeout(() => { s.current.vel -= 45; }, 800);
     const tick = (now) => {
       const st = s.current;
       const dt = Math.min((now - last) / 1000, 0.032);
@@ -109,7 +110,10 @@ export default function useBadgePhysics() {
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf);
+    return () => {
+      cancelAnimationFrame(raf);
+      clearTimeout(landing);
+    };
   }, []);
 
   return {

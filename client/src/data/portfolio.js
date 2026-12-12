@@ -71,7 +71,7 @@ export const experience = {
     { value: "15+", label: "files refactored" },
     { value: "2", label: "permission roles" },
   ],
-  tags: ["React.js", "Node.js", "Express.js", "Tailwind CSS", "MongoDB", "Docker"],
+  tags: ["React.js", "Zustand", "Node.js", "Express.js", "Tailwind CSS", "MongoDB", "Docker"],
   gallery: [
     {
       label: "PMES landing page",
