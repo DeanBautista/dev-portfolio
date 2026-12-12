@@ -227,6 +227,17 @@ export const stack = {
   also: "Java · Python · C# · .NET",
 };
 
+export const contact = {
+  lead:
+    "Hiring for a development or software engineering role, or have a project in mind? My inbox is open and I usually reply within a day.",
+  email: "deanpaolo.bautista@gmail.com",
+};
+
+// same links as the badge back, in the order the footer shows them
+export const socialLinks = ["GitHub", "LinkedIn", "Resume", "Email"].map((label) =>
+  contactLinks.find((link) => link.label === label)
+);
+
 export const moreProjectsHref = "https://github.com/your-username?tab=repositories";
 
 export const barcodePattern = [3,2,5,2,2,4,3,2,6,2,3,3,2,5,2,4,2,3,5,2,3,2,4,3,2,5,3,2,4,2];
