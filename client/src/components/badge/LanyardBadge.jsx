@@ -10,7 +10,7 @@ export default function LanyardBadge() {
       {/* strap */}
       <div
         aria-hidden="true"
-        className="absolute -top-1 left-1/2 z-1 -ml-[22px] flex h-[122px] w-11 items-center justify-center overflow-hidden rounded-[0_0_6px_6px] border-3 border-ink bg-peach"
+        className="absolute -top-1 left-1/2 z-1 -ml-[22px] flex h-[122px] w-11 animate-lanyard-drop items-center justify-center overflow-hidden rounded-[0_0_6px_6px] border-3 border-ink bg-peach"
       >
         <span className="font-mono text-[10px] font-semibold tracking-[3px] whitespace-nowrap [writing-mode:vertical-rl]">
           DEAN PAOLO BAUTISTA • FULL STACK •
@@ -18,7 +18,7 @@ export default function LanyardBadge() {
       </div>
 
       {/* swinging badge */}
-      <div ref={swingRef} className="absolute top-[100px] left-1/2 z-2 -ml-[145px] w-[290px] origin-[50%_8px] will-change-transform">
+      <div ref={swingRef} className="absolute top-[100px] left-1/2 z-2 -ml-[145px] w-[290px] origin-[50%_8px] animate-lanyard-drop will-change-transform">
         <div className="relative z-3 mx-auto -mb-2 h-[26px] w-[34px] rounded-t-lg rounded-b-sm bg-ink after:absolute after:inset-x-2.5 after:inset-y-[7px] after:rounded-sm after:border-3 after:border-bg" />
 
         <div
@@ -39,7 +39,7 @@ export default function LanyardBadge() {
 
         <p
           aria-hidden="true"
-          className={`mt-[22px] text-center font-mono text-[11px] font-medium tracking-[2px] text-muted uppercase transition-opacity duration-400 ${
+          className={`mt-[22px] animate-fade-up text-center font-mono text-[11px] font-medium tracking-[2px] text-muted uppercase transition-opacity duration-400 [animation-delay:1300ms] ${
             hintGone ? "opacity-0" : ""
           }`}
         >

@@ -1,3 +1,30 @@
-@keyframes pop {
-  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+:root { --lanyard-drop: 720px; }
+@media (max-width: 900px) { :root { --lanyard-drop: 200px; } }
+
+@theme {
+  --animate-fade-up: fade-up .7s cubic-bezier(.2, .8, .2, 1) backwards;
+  --animate-fade-down: fade-down .6s ease-out backwards;
+  --animate-pop: pop .6s cubic-bezier(.34, 1.56, .64, 1) backwards;
+  --animate-lanyard-drop: lanyard-drop 1s .2s backwards;
+
+  @keyframes fade-up {
+    from { opacity: 0; translate: 0 24px; }
+  }
+  @keyframes fade-down {
+    from { opacity: 0; translate: 0 -16px; }
+  }
+  @keyframes pop {
+    from { opacity: 0; scale: .6; }
+  }
+  @keyframes lanyard-drop {
+    0%   { translate: 0 calc(var(--lanyard-drop) * -1); opacity: 0; animation-timing-function: cubic-bezier(.5, 0, .9, .6); }
+    20%  { opacity: 1; }
+    60%  { translate: 0 10px; animation-timing-function: ease-out; }
+    80%  { translate: 0 -4px; animation-timing-function: ease-in-out; }
+    100% { translate: 0 0; opacity: 1; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-"] { animation: none; }
 }

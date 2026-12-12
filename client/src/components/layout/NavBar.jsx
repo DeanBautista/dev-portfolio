@@ -2,7 +2,7 @@ import { navLinks } from "../../data/portfolio";
 
 export default function Navbar() {
   return (
-    <nav className="relative z-5 flex items-center gap-14 py-[26px] max-[900px]:justify-between max-[900px]:gap-5">
+    <nav className="relative z-5 flex animate-fade-down items-center gap-14 py-[26px] max-[900px]:justify-between max-[900px]:gap-5">
       <a href="#" className="font-serif text-[26px]">
         Dean Bautista<span className="font-mono text-[15px] text-muted">_dev</span>
       </a>
