@@ -52,4 +52,40 @@ export const education = {
   ],
 };
 
+export const experience = {
+  org: "BulSU Planning & Development Office",
+  logo: "/images/bulsu-pdo-icon.jpg",
+  role: "Software Development Intern",
+  period: "Jan 2026 – Apr 2026 · 4 months",
+  location: "Malolos, Bulacan",
+  heading: "What I worked on",
+  summary:
+    "Worked on the office's web platform for form submissions, helping extend it from a single-office setup to one where requests move through approvals across multiple offices.",
+  impact: [
+    "Developed and validated **14 RESTful API endpoints** with role-based access control, separating admin and user permissions for authentication and authorization.",
+    "Refactored the database schema and updated **15+ frontend and backend files** to support multi-office, sequential approval workflows for form submissions.",
+    "Translated **Figma mockups** and functional requirements into responsive React pages and reusable UI components shared across the platform.",
+  ],
+  stats: [
+    { value: "14", label: "API endpoints" },
+    { value: "15+", label: "files refactored" },
+    { value: "2", label: "permission roles" },
+  ],
+  tags: ["React.js", "Node.js", "Express.js", "Tailwind CSS", "MongoDB", "Docker"],
+  gallery: [
+    {
+      label: "PMES landing page",
+      caption: "PMES landing page",
+      src: "/images/pmes-1.png",
+      alt: "Performance Monitoring and Evaluation System landing page",
+    },
+    {
+      label: "PMES sign-in page",
+      caption: "PMES sign-in page",
+      src: "/images/pmes-2.png",
+      alt: "Performance Monitoring and Evaluation System sign-in page",
+    },
+  ],
+};
+
 export const barcodePattern = [3,2,5,2,2,4,3,2,6,2,3,3,2,5,2,4,2,3,5,2,3,2,4,3,2,5,3,2,4,2];
