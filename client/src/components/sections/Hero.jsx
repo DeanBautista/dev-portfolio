@@ -1,7 +1,7 @@
 import Navbar from "../layout/Navbar";
 import Button from "../ui/Button";
 import LanyardBadge from "../badge/LanyardBadge";
-import { services } from "../../data/portfolio";
+import { services, links } from "../../data/portfolio";
 
 export default function Hero() {
   return (
@@ -27,8 +27,8 @@ export default function Hero() {
 
           <div className="flex animate-fade-up flex-wrap gap-3 [animation-delay:450ms]">
             <Button href="#projects">View projects</Button>
-            <Button href="https://github.com/your-username" variant="alt" external>GitHub ↗</Button>
-            <Button href="/Dean-Bautista-CV.pdf" variant="alt" download>Download CV ↓</Button>
+            <Button href={links.github} variant="alt" external>GitHub ↗</Button>
+            <Button href={links.resume} variant="alt" download>Download CV ↓</Button>
           </div>
 
           <ul className="mt-9 max-w-[560px]">

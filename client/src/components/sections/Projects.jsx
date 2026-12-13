@@ -1,10 +1,8 @@
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
-import Reveal from "../ui/Reveal";
-import Button from "../ui/Button";
 import FeaturedProject from "../projects/FeaturedProject";
 import ProjectCard from "../projects/ProjectCard";
-import { projects, moreProjectsHref } from "../../data/portfolio";
+import { projects } from "../../data/portfolio";
 
 export default function Projects() {
   return (
@@ -20,10 +18,6 @@ export default function Projects() {
           <ProjectCard key={p.name} {...p} />
         ))}
       </div>
-
-      <Reveal className="mt-11 text-center">
-        <Button href={moreProjectsHref} variant="alt" external>More on GitHub ↗</Button>
-      </Reveal>
     </Section>
   );
 }

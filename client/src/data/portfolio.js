@@ -19,13 +19,6 @@ export const badgeDetails = [
   { term: "Status", value: "Open to work" },
 ];
 
-export const contactLinks = [
-  { label: "Email", href: "mailto:deanpaolo.bautista@gmail.com", icon: "→" },
-  { label: "GitHub", href: "https://github.com/your-username", icon: "↗", external: true },
-  { label: "LinkedIn", href: "https://linkedin.com/in/your-username", icon: "↗", external: true },
-  { label: "Resume", href: "/Dean-Bautista-CV.pdf", icon: "↓", download: true },
-];
-
 export const contactInfo = {
   basedIn: "Hagonoy, Bulacan, PH",
   timeZone: "Asia/Manila",
@@ -133,7 +126,11 @@ export const featured = {
     src: "/images/job-tracker-board.png",
     alt: "Job Application Tracker Kanban board",
   },
-  links: { details: "/projects/job-tracker.html", live: "#", code: "#" },
+    links: {
+      details: "/projects/job-tracker.html",
+      live: "https://job-tracker-six-tan.vercel.app/",
+      code: "https://github.com/DeanBautista/JobTracker",
+    },
 };
 
 export const projects = [
@@ -145,7 +142,11 @@ export const projects = [
     tags: ["React.js", "Tailwind CSS", "Express.js", "MongoDB", "JWT", "Cloudinary", "Postman"],
     tone: "sky",
     image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
-    links: { details: "/projects/flavorfind.html", code: "#", live: "#" },
+    links: {
+      details: "/projects/flavorfind.html",
+      live: "https://flavor-find-wfrv.vercel.app/",
+      code: "https://github.com/DeanBautista/FlavorFind",
+    },
   },
   {
     meta: "AI-POWERED WEB APP",
@@ -155,7 +156,11 @@ export const projects = [
     tags: ["PHP", "JavaScript", "Tailwind CSS", "MySQL", "Groq API", "Gemini API", "Puppeteer"],
     tone: "peach",
     image: { src: "/images/resumatch-main-image.jpg", alt: "ResuMatch resume matching homepage" },
-    links: { details: "/projects/resumatch.html", code: "#", live: "#" },
+    links: {
+      details: "/projects/resumatch.html",
+      live: "https://resumatch.cu.ma/",
+      code: "https://github.com/DeanBautista/ResuMatch",
+    },
   },
   {
     meta: "FULL STACK CMS",
@@ -165,7 +170,11 @@ export const projects = [
     tags: ["React.js", "Zustand", "Tailwind CSS", "Express.js", "MySQL", "JWT", "Cloudinary"],
     tone: "mint",
     image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
-    links: { details: "/projects/devblog.html", code: "#", live: "#" },
+    links: {
+      details: "/projects/devblog.html",
+      live: "https://devblog-lemon.vercel.app/",
+      code: "https://github.com/DeanBautista/devblog",
+    },
   },
 ];
 
@@ -227,11 +236,29 @@ export const stack = {
   also: "Java · Python · C# · .NET",
 };
 
+const gmailCompose = (to, subject = "") =>
+  `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${encodeURIComponent(subject)}`;
+
+export const links = {
+  github: "https://github.com/DeanBautista",
+  linkedin: "https://www.linkedin.com/in/dean-paolo-bautista-6145083ba/",
+  email: gmailCompose("deanpaolo.bautista@gmail.com", "Saw your portfolio, let's connect"),
+  resume: "/Dean-Bautista-CV.pdf",
+};
+
 export const contact = {
   lead:
     "Hiring for a development or software engineering role, or have a project in mind? My inbox is open and I usually reply within a day.",
   email: "deanpaolo.bautista@gmail.com",
 };
+
+
+export const contactLinks = [
+    { label: "Email", href: links.email, icon: "→", external: true },
+  { label: "GitHub", href: links.github, icon: "↗", external: true },
+  { label: "LinkedIn", href: links.linkedin, icon: "↗", external: true },
+  { label: "Resume", href: links.resume, icon: "↓", download: true },
+];
 
 // same links as the badge back, in the order the footer shows them
 export const socialLinks = ["GitHub", "LinkedIn", "Resume", "Email"].map((label) =>
