@@ -1,8 +1,22 @@
+import { useState } from "react";
 import Reveal from "../ui/Reveal";
 import SectionHeading from "../ui/SectionHeading";
-import { contact, socialLinks } from "../../data/portfolio";
+import { contact, socialLinks, links } from "../../data/portfolio";
 
 export default function Contact() {
+
+  const [copied, setCopied] = useState(false);
+
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(contact.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      /* clipboard blocked: the mailto link still works */
+    }
+  };
+
   return (
     <section id="contact" className="border-t-3 border-ink bg-ink px-(--pad) pt-[120px] pb-10 text-bg">
       <div className="mx-auto max-w-[1180px]">
@@ -18,12 +32,24 @@ export default function Contact() {
 
           <p className="mb-9 max-w-[560px] text-[19px] leading-[1.7] text-[#D9D9E6]">{contact.lead}</p>
 
-          <a
-            href={`mailto:${contact.email}`}
-            className="inline-flex items-center gap-3.5 rounded-[18px] border-3 border-bg bg-bg px-[30px] py-5 font-mono text-[length:clamp(15px,2vw,22px)] font-medium break-all text-ink transition duration-200 hover:-translate-x-[3px] hover:-translate-y-[3px] hover:shadow-[7px_7px_0_var(--color-peach)]"
-          >
-            {contact.email} <span aria-hidden="true">↗</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={links.email}
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-3.5 rounded-[18px] border-3 border-bg bg-bg px-[30px] py-5 font-mono text-[length:clamp(15px,2vw,22px)] font-medium break-all text-ink transition duration-200 hover:-translate-x-[3px] hover:-translate-y-[3px] hover:shadow-[7px_7px_0_var(--color-peach)]"
+            >
+              {contact.email} <span aria-hidden="true">↗</span>
+            </a>
+            <button
+              type="button"
+              onClick={copyEmail}
+              aria-live="polite"
+              className="cursor-pointer rounded-[14px] border-2 border-bg px-5 py-[18px] font-mono text-sm font-medium transition duration-200 hover:bg-bg hover:text-ink"
+            >
+              {copied ? "Copied ✓" : "Copy email"}
+            </button>
+          </div>
         </Reveal>
 
         <Reveal
