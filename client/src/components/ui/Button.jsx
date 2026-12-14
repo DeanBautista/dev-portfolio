@@ -1,3 +1,5 @@
+import AppLink from "./AppLink";
+
 const base =
   "inline-block rounded-[14px] border-2 border-ink px-[30px] py-[15px] font-semibold transition duration-200 hover:-translate-x-[3px] hover:-translate-y-[3px]";
 
@@ -8,13 +10,13 @@ const variants = {
 
 export default function Button({ href, variant = "primary", external, download, children }) {
   return (
-    <a
+    <AppLink
       href={href}
       className={`${base} ${variants[variant]}`}
       {...(external && { target: "_blank", rel: "noopener" })}
       {...(download && { download: true })}
     >
       {children}
-    </a>
+    </AppLink>
   );
 }

@@ -1,25 +1,20 @@
-import Hero from "./components/sections/Hero";
-import About from "./components/sections/About";
-import Experience from "./components/sections/Experience";
-import Capstone from "./components/sections/Capstone";
-import Projects from "./components/sections/Projects";
-import TechStack from "./components/sections/TechStack";
-import Contact from "./components/sections/Contact";
+import { Routes, Route, Navigate } from "react-router-dom";
 import SideRail from "./components/layout/SideRail";
+import Home from "./pages/Home";
+import ProjectDetail from "./pages/ProjectDetail";
+import useScrollToHash from "./hooks/useScrollToHash";
 
 export default function App() {
+  useScrollToHash();
+
   return (
     <>
       <SideRail />
-      <Hero />
-      <main>
-        <About />
-        <Experience />
-        <Capstone />
-        <Projects />
-        <TechStack />
-      </main>
-      <Contact />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/projects/:slug" element={<ProjectDetail />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
     </>
   );
 }

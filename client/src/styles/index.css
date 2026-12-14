@@ -1,6 +1,30 @@
 @import "tailwindcss";
 @import "./animations.css";
 
+.strip-scroll::-webkit-scrollbar { height: 18px; }
+.strip-scroll::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+
+/* outline is an inset ring, so the thumb can never paint over it */
+.strip-scroll::-webkit-scrollbar-track {
+  background: var(--color-bg);
+  border-radius: 9px;
+  box-shadow: inset 0 0 0 2px var(--color-ink);
+}
+
+/* transparent border + padding-box clip = a gap around the thumb */
+.strip-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-ink);
+  background-clip: padding-box;
+  border: 4px solid transparent;
+  border-radius: 9px;
+}
+.strip-scroll::-webkit-scrollbar-thumb:hover  { background: var(--color-peach); background-clip: padding-box; }
+.strip-scroll::-webkit-scrollbar-thumb:active { background: var(--color-sky); background-clip: padding-box; }
+
+@supports not selector(::-webkit-scrollbar) {
+  .strip-scroll { scrollbar-width: auto; scrollbar-color: var(--color-ink) var(--color-bg); }
+}
+
 @theme {
   --color-bg: #F7F4EE;
   --color-ink: #2B2D42;
