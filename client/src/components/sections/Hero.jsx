@@ -1,4 +1,4 @@
-import Navbar from "../layout/Navbar";
+import Navbar from "../layout/NavBar";
 import Button from "../ui/Button";
 import LanyardBadge from "../badge/LanyardBadge";
 import { services, links } from "../../data/portfolio";
