@@ -84,6 +84,7 @@ export const experience = {
 export const capstone = {
   label: "CAPSTONE PROJECT",
   name: "BulSU Space",
+  slug: "bulsu-space",
   summary:
     "A social platform for Bulacan State University's students, faculty and admin that also keeps the university connected with its alumni. Graduates keep their accounts after they leave, and can invite alumni who graduated before the system existed, so the alumni network grows on its own.",
   badges: [
@@ -100,7 +101,7 @@ export const capstone = {
     "Implemented **MFA verification** with automated email delivery via Firebase Cloud Functions.",
   ],
   tags: ["React.js", "TypeScript", "Tailwind CSS", "Firebase", "Azure"],
-  detailsHref: "/capstone.html", // change to "/capstone" if you add a router
+  detailsHref: "/projects/bulsu-space",
   privateNote: "Repo private (university policy)",
   image: {
     label: "capstone screenshot",
@@ -113,6 +114,7 @@ export const featured = {
   sticker: "★ Featured project",
   meta: "FULL STACK WEB APP · 2026",
   name: "Job Application Tracker",
+  slug: "job-tracker",
   summary:
     "A job search tracker with a drag-and-drop Kanban board, automatic reminders and a funnel dashboard. React frontend backed by a RESTful Express API and MySQL.",
   impact: [
@@ -126,24 +128,25 @@ export const featured = {
     src: "/images/job-tracker-board.png",
     alt: "Job Application Tracker Kanban board",
   },
-    links: {
-      details: "/projects/job-tracker.html",
-      live: "https://job-tracker-six-tan.vercel.app/",
-      code: "https://github.com/DeanBautista/JobTracker",
-    },
+  links: {
+    details: "/projects/job-tracker",
+    live: "https://job-tracker-six-tan.vercel.app/",
+    code: "https://github.com/DeanBautista/JobTracker",
+  },
 };
 
 export const projects = [
   {
     meta: "FULL STACK WEB APP",
     name: "FlavorFind",
+    slug: "flavorfind",
     summary:
       "A recipe discovery platform with ingredient-based search, user collections and built-in cooking timers. React frontend backed by a RESTful Node.js API.",
     tags: ["React.js", "Tailwind CSS", "Express.js", "MongoDB", "JWT", "Cloudinary", "Postman"],
     tone: "sky",
     image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
     links: {
-      details: "/projects/flavorfind.html",
+      details: "/projects/flavorfind",
       live: "https://flavor-find-wfrv.vercel.app/",
       code: "https://github.com/DeanBautista/FlavorFind",
     },
@@ -151,13 +154,14 @@ export const projects = [
   {
     meta: "AI-POWERED WEB APP",
     name: "ResuMatch",
+    slug: "resumatch",
     summary:
       "An AI resume screening tool that compares uploaded resumes against a job description, scores the match and generates a downloadable report. Uses Groq with Gemini as a fallback.",
     tags: ["PHP", "JavaScript", "Tailwind CSS", "MySQL", "Groq API", "Gemini API", "Puppeteer"],
     tone: "peach",
     image: { src: "/images/resumatch-main-image.jpg", alt: "ResuMatch resume matching homepage" },
     links: {
-      details: "/projects/resumatch.html",
+      details: "/projects/resumatch",
       live: "https://resumatch.cu.ma/",
       code: "https://github.com/DeanBautista/ResuMatch",
     },
@@ -165,18 +169,125 @@ export const projects = [
   {
     meta: "FULL STACK CMS",
     name: "DevBlog",
+    slug: "devblog",
     summary:
       "A personal CMS blog platform with an admin dashboard for writing, managing and publishing posts in Markdown, served on a public-facing site.",
     tags: ["React.js", "Zustand", "Tailwind CSS", "Express.js", "MySQL", "JWT", "Cloudinary"],
     tone: "mint",
     image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
     links: {
-      details: "/projects/devblog.html",
+      details: "/projects/devblog",
       live: "https://devblog-lemon.vercel.app/",
       code: "https://github.com/DeanBautista/devblog",
     },
   },
 ];
+
+export const projectDetails = {
+  "bulsu-space": {
+    lead: "A social platform for BulSU's students, faculty and admin that also keeps the university connected with its alumni.",
+    highlights: [
+      { title: "Alumni stay connected", text: "Graduates keep their accounts and can invite alumni from before the system existed, so the network grows on its own." },
+      { title: "8 user types, one rule set", text: "Role-based Firestore security rules covering 8 distinct user types, with a responsive React UI across 6 platform views." },
+      { title: "Built-in messaging", text: "Messenger-style private and group chats with pinned messages, reactions, attachments and seen status." },
+    ],
+    images: [
+      { label: "Community dashboard", src: null, alt: "BulSU Space student community dashboard", caption: "The student community dashboard" },
+      {
+        label: "Spaces",
+        src: "/images/bulsu_space/bulsu-1.png",
+        alt: "Spaces page showing groups members can join and interact in",
+        caption: "Spaces: join a group to open it, then post and interact with other members",
+      },
+      {
+        label: "Batch account creation",
+        src: "/images/bulsu_space/bulsu-2.png",
+        alt: "Batch account creation page for uploading an Excel file",
+        caption: "Batch account creation: Super Admin and Registrar upload an Excel file to create many accounts at once",
+      },
+      {
+        label: "Messages",
+        src: "/images/bulsu_space/bulsu-3.png",
+        alt: "Private chat showing a pinned message and reactions",
+        caption: "Messages: private and group chats with pinned messages, reactions and attachments",
+      },
+    ],
+  },
+  "job-tracker": {
+    lead: "A full stack app that runs a job search from one Kanban board, with a dashboard showing where applications stall.",
+    highlights: [
+      { title: "Kanban with history", text: "Nine stages with drag-and-drop ordering. Every stage change is logged and feeds a funnel dashboard." },
+      { title: "Secure and private", text: "Email verification, Google and GitHub OAuth, and per-user data isolation. Tested with Jest and Supertest in CI." },
+      { title: "Designed schema", text: "14 MySQL tables with Knex migrations, and indexes on the main queries checked with EXPLAIN." },
+    ],
+    images: [
+      { label: "Kanban board", src: null, alt: "Kanban board with nine stages", caption: "Drag an application between the nine stages" },
+      { label: "Funnel dashboard", src: "/images/job_application_tracker/job-tracker-2.png", alt: "Job application dashboard with reminders, application metrics, a funnel and weekly activity charts", caption: "Funnel built from the stage history log" },
+      { label: "Sign-in", src: "/images/job_application_tracker/job-tracker-1.jpeg", alt: "Job Tracker sign-in page with email, Google and GitHub options", caption: "Email verification plus Google and GitHub sign-in" },
+    ],
+  },
+  flavorfind: {
+    lead: "A recipe discovery platform where you search by the ingredients you already have, save recipes to collections and cook with built-in timers.",
+    highlights: [
+      { title: "Search by ingredient", text: "Find recipes from what's already in your kitchen instead of browsing by dish name." },
+      { title: "Collections and timers", text: "Save recipes into your own collections and run cooking timers while you follow along." },
+      { title: "React and a REST API", text: "A React frontend on a Node and Express API, with MongoDB, JWT auth and Cloudinary for images." },
+    ],
+    images: [
+      { label: "Recipe search", src: null, alt: "Ingredient-based recipe search", caption: "Search by the ingredients you have" },
+      {
+        label: "Saved recipes",
+        src: "/images/flavorfind/flavo-find-2.jpeg",
+        alt: "FlavorFind profile with recipe, like and review counts and saved recipe cards",
+        caption: "Profile overview with saved recipes, likes and reviews",
+      },
+      {
+        label: "Recipe search results",
+        src: "/images/flavorfind/flavor-find-1.jpeg",
+        alt: "Recipe results with category and difficulty filters and sorting controls",
+        caption: "Debounced live search across recipes, ingredients and cuisines, with filters and sorting",
+      },
+    ],
+  },
+  resumatch: {
+    lead: "An AI resume screening tool that compares a resume with a job description, scores the match and produces a downloadable report.",
+    highlights: [
+      { title: "Match scoring", text: "Upload a resume, add a job description and get a score for how well they line up." },
+      { title: "Two AI providers", text: "Groq handles the analysis, with Gemini as a fallback if it fails." },
+      { title: "Downloadable report", text: "Results come as a report you can download and share." },
+    ],
+    images: [
+      { label: "Upload and analyze", src: null, alt: "Resume upload screen", caption: "Upload a resume and a job description" },
+      { label: "Results report", src: "/images/resumatch/resumatch-1.png", alt: "Resume analysis report with an 85% match score, skills breakdown, strengths and gaps", caption: "Match score with the downloadable report" },
+    ],
+  },
+  devblog: {
+    lead: "A personal CMS blog with an admin dashboard for writing and publishing posts, and a public site that shows them.",
+    highlights: [
+      { title: "Admin dashboard", text: "Create, edit and publish posts from one place, with a Markdown editor." },
+      { title: "Public site", text: "Only published posts appear on the public-facing blog." },
+      { title: "Full stack, end to end", text: "React and Zustand on the front, an Express and MySQL API behind it, Cloudinary for media and JWT for admin login." },
+    ],
+    images: [
+      { label: "Public blog", src: null, alt: "Public-facing blog", caption: "The public-facing site" },
+      { label: "Admin dashboard", src: "/images/devblog/devblog-1.jpeg", alt: "DevCore CMS admin dashboard showing post, view and tag engagement metrics", caption: "Post publishing metrics, readership and tag engagement" },
+    ],
+  },
+};
+
+export const getProject = (slug) => {
+  const base = [featured, capstone, ...projects].find((p) => p.slug === slug);
+  if (!base) return null;
+
+  const detail = projectDetails[slug];
+  const images = detail.images.map((img, i) =>
+    i === 0 && !img.src && base.image?.src
+      ? { ...img, src: base.image.src, alt: base.image.alt || img.alt }
+      : img
+  );
+
+  return { ...base, ...detail, images };
+};
 
 export const stack = {
   groups: [
@@ -264,6 +375,7 @@ export const contactLinks = [
 export const socialLinks = ["GitHub", "LinkedIn", "Resume", "Email"].map((label) =>
   contactLinks.find((link) => link.label === label)
 );
+
 
 export const moreProjectsHref = "https://github.com/your-username?tab=repositories";
 

@@ -76,7 +76,7 @@ export default function Contact() {
         <footer className="mt-20 flex flex-wrap justify-between gap-5 font-mono text-xs font-medium text-[#B9B9CC]">
           <span>© {new Date().getFullYear()} Dean Paolo Bautista</span>
           <span>Designed & built by me</span>
-          <a href="#" className="underline-offset-4 hover:underline">Back to top ↑</a>
+          <a href="#" className="underline-offset-4 hover:underline">top ↑</a>
         </footer>
       </div>
     </section>

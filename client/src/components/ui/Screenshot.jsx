@@ -1,6 +1,6 @@
 import { useRef } from "react";
 
-const tones = {
+export const tones = {
   sky: "bg-[repeating-linear-gradient(-45deg,var(--color-sky)_0_14px,#B5DBFF_14px_28px)]",
   skySoft: "bg-[repeating-linear-gradient(-45deg,#C9E4FF_0_14px,#BBDDFF_14px_28px)]",
   peach: "bg-[repeating-linear-gradient(-45deg,var(--color-peach)_0_14px,#FFC4B8_14px_28px)]",
@@ -53,7 +53,7 @@ export default function Screenshot({ src, alt = "", label, tone = "sky" }) {
         <dialog
           ref={dialogRef}
           onClick={(e) => e.target === e.currentTarget && close()}
-          className="m-auto overflow-visible bg-transparent p-0 backdrop:bg-ink/70 backdrop:backdrop-blur-sm"
+          className="m-auto max-h-none max-w-none overflow-visible bg-transparent p-0 backdrop:bg-ink/70 backdrop:backdrop-blur-sm"
         >
           <div className="animate-[pop_0.25s_ease-out] overflow-hidden rounded-2xl border-3 border-ink bg-card shadow-[8px_8px_0_var(--color-ink)]">
             <div className="flex h-9 items-center gap-1.5 border-b-3 border-ink bg-card px-3">
@@ -71,7 +71,7 @@ export default function Screenshot({ src, alt = "", label, tone = "sky" }) {
             <img
               src={src}
               alt={alt}
-              className="block max-h-[70vh] max-w-[min(880px,90vw)] object-contain"
+              className="block max-h-[calc(100vh-110px)] w-[min(1400px,94vw)] object-contain"
             />
           </div>
         </dialog>
