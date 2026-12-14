@@ -17,10 +17,9 @@ export default function FeaturedProject() {
         {f.sticker}
       </span>
 
-      <div className="flex items-center rounded-tl-[19px] rounded-bl-[19px] border-r-3 border-ink bg-sky px-8 pt-10 pb-8 max-[1100px]:rounded-tr-[19px] max-[1100px]:rounded-bl-none max-[1100px]:border-r-0 max-[1100px]:border-b-3 max-[600px]:px-[18px] max-[600px]:pt-[34px] max-[600px]:pb-[18px]">
-        <div className="w-full">
-          <Screenshot tone="skySoft" label={f.image.label} src={f.image.src} alt={f.image.alt} />
-        </div>
+      <div className="flex flex-col justify-center gap-5 rounded-tl-[19px] rounded-bl-[19px] border-r-3 border-ink bg-sky px-6 pt-10 pb-6 max-[1100px]:rounded-tr-[19px] max-[1100px]:rounded-bl-none max-[1100px]:border-r-0 max-[1100px]:border-b-3 max-[600px]:px-[18px] max-[600px]:pt-[34px] max-[600px]:pb-[18px]">
+        <Screenshot tone="skySoft" label={f.image.label} src={f.image.src} alt={f.image.alt} />
+        <TagList items={f.tags} />
       </div>
 
       <div className="px-9 pt-10 pb-9 max-[600px]:px-[22px] max-[600px]:py-[26px]">
@@ -29,9 +28,8 @@ export default function FeaturedProject() {
         <p className="mb-[22px] leading-[1.7] text-muted">{f.summary}</p>
 
         <ImpactList items={f.impact} itemClass="text-[15px]" />
-        <TagList items={f.tags} className="mt-[22px] mb-[26px]" />
 
-        <div className="flex flex-wrap gap-3">
+        <div className="mt-7 flex flex-wrap gap-3">
           <Button href={f.links.details}>Details →</Button>
           <Button href={f.links.live} variant="alt" external>Live ↗</Button>
           <Button href={f.links.code} variant="alt" external>Code ↗</Button>
