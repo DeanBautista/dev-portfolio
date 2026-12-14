@@ -165,7 +165,3 @@ Before publishing, make sure these exist in `public/`:
 - GitHub: [@DeanBautista](https://github.com/DeanBautista)
 - LinkedIn: [dean-paolo-bautista](https://www.linkedin.com/in/dean-paolo-bautista-6145083ba/)
 - Email: deanpaolo.bautista@gmail.com
-
-## License
-
-© 2026 Dean Paolo Bautista. All rights reserved. The code is public for reference; please don't reuse the content, images or personal branding.
