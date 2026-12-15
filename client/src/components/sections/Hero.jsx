@@ -28,7 +28,7 @@ export default function Hero() {
           <div className="flex animate-fade-up flex-wrap gap-3 [animation-delay:450ms]">
             <Button href="#projects">View projects</Button>
             <Button href={links.github} variant="alt" external>GitHub ↗</Button>
-            <Button href={links.resume} variant="alt" download>Download CV ↓</Button>
+            <Button href={links.resume} variant="alt" download>Download Resume ↓</Button>
           </div>
 
           <ul className="mt-9 max-w-[560px]">
