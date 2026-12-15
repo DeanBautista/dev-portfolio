@@ -354,7 +354,7 @@ export const links = {
   github: "https://github.com/DeanBautista",
   linkedin: "https://www.linkedin.com/in/dean-paolo-bautista-6145083ba/",
   email: gmailCompose("deanpaolo.bautista@gmail.com", "Saw your portfolio, let's connect"),
-  resume: "/Dean-Bautista-CV.pdf",
+  resume: "/pdf/Dean-Paolo-Bautista_Resume.pdf",
 };
 
 export const contact = {

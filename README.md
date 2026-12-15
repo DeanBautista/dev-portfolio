@@ -60,7 +60,8 @@ client/
 ├── public/
 │   ├── images/                  # screenshots and logos
 │   ├── favicon.svg
-│   └── Dean-Bautista-CV.pdf     # resume linked from the site
+│   └── pdf/
+│       └── Dean-Paolo-Bautista_Resume.pdf  # resume linked from the site
 ├── src/
 │   ├── components/
 │   │   ├── badge/               # LanyardBadge, BadgeFront, BadgeBack, BadgeTop, BadgeInfo, Barcode
@@ -154,7 +155,7 @@ The site is deployed on Vercel.
 
 Before publishing, make sure these exist in `public/`:
 
-- `Dean-Bautista-CV.pdf`
+- `pdf/Dean-Paolo-Bautista_Resume.pdf`
 - `favicon.svg`
 - every image referenced in `portfolio.js` under `images/`
 
