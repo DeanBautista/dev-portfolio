@@ -113,7 +113,7 @@ export const capstone = {
 export const featured = {
   sticker: "★ Featured project",
   meta: "FULL STACK WEB APP · 2026",
-  name: "Job Application Tracker",
+  name: "Job Tracker: full-stack web app for managing a job search from wishlist to offer",
   slug: "job-tracker",
   summary:
     "A job search tracker with a drag-and-drop Kanban board, automatic reminders and a funnel dashboard. React frontend backed by a RESTful Express API and MySQL.",
@@ -126,7 +126,7 @@ export const featured = {
   image: {
     label: "job tracker screenshot",
     src: "/images/job-tracker-board.png",
-    alt: "Job Application Tracker Kanban board",
+    alt: "Job Tracker Kanban board",
   },
   links: {
     details: "/projects/job-tracker",
@@ -137,18 +137,18 @@ export const featured = {
 
 export const projects = [
   {
-    meta: "FULL STACK WEB APP",
-    name: "FlavorFind",
-    slug: "flavorfind",
+    meta: "FULL STACK CMS",
+    name: "DevCore CMS",
+    slug: "devblog",
     summary:
-      "A recipe discovery platform with ingredient-based search, user collections and built-in cooking timers. React frontend backed by a RESTful Node.js API.",
-    tags: ["React.js", "Tailwind CSS", "Express.js", "MongoDB", "JWT", "Cloudinary", "Postman"],
-    tone: "sky",
-    image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
+      "A personal CMS blog platform with an admin dashboard for writing, managing and publishing posts in Markdown, served on a public-facing site.",
+    tags: ["React.js", "Zustand", "Tailwind CSS", "Express.js", "MySQL", "JWT", "Cloudinary"],
+    tone: "mint",
+    image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
     links: {
-      details: "/projects/flavorfind",
-      live: "https://flavor-find-wfrv.vercel.app/",
-      code: "https://github.com/DeanBautista/FlavorFind",
+      details: "/projects/devblog",
+      live: "https://devcore-cms-dean.vercel.app/",
+      code: "https://github.com/DeanBautista/devcore-cms",
     },
   },
   {
@@ -167,18 +167,18 @@ export const projects = [
     },
   },
   {
-    meta: "FULL STACK CMS",
-    name: "DevBlog",
-    slug: "devblog",
+    meta: "FULL STACK WEB APP",
+    name: "FlavorFind",
+    slug: "flavorfind",
     summary:
-      "A personal CMS blog platform with an admin dashboard for writing, managing and publishing posts in Markdown, served on a public-facing site.",
-    tags: ["React.js", "Zustand", "Tailwind CSS", "Express.js", "MySQL", "JWT", "Cloudinary"],
-    tone: "mint",
-    image: { src: "/images/devcore-main-image.jpg", alt: "DevCore CMS homepage" },
+      "A recipe discovery platform with ingredient-based search, user collections and built-in cooking timers. React frontend backed by a RESTful Node.js API.",
+    tags: ["React.js", "Tailwind CSS", "Express.js", "MongoDB", "JWT", "Cloudinary", "Postman"],
+    tone: "sky",
+    image: { src: "/images/flavor-find-main-image.jpeg", alt: "FlavorFind recipe discovery homepage" },
     links: {
-      details: "/projects/devblog",
-      live: "https://devblog-lemon.vercel.app/",
-      code: "https://github.com/DeanBautista/devblog",
+      details: "/projects/flavorfind",
+      live: "https://flavor-find-wfrv.vercel.app/",
+      code: "https://github.com/DeanBautista/FlavorFind",
     },
   },
 ];
