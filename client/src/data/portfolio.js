@@ -162,7 +162,7 @@ export const projects = [
     image: { src: "/images/resumatch-main-image.jpg", alt: "ResuMatch resume matching homepage" },
     links: {
       details: "/projects/resumatch",
-      live: "https://resumatch.cu.ma/",
+      live: "http://resumatch.byethost5.com/",
       code: "https://github.com/DeanBautista/ResuMatch",
     },
   },
