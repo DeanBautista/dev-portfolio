@@ -48,7 +48,7 @@ export const education = {
 export const experience = {
   org: "BulSU Planning & Development Office",
   logo: "/images/bulsu-pdo-icon.jpg",
-  role: "Software Development Intern",
+  role: "Full-Stack Developer Intern",
   period: "Jan 2026 – Apr 2026 · 4 months",
   location: "Malolos, Bulacan",
   heading: "What I worked on",
@@ -214,6 +214,7 @@ export const projectDetails = {
     ],
   },
   "job-tracker": {
+    name: "Job Tracker",
     lead: "A full stack app that runs a job search from one Kanban board, with a dashboard showing where applications stall.",
     highlights: [
       { title: "Kanban with history", text: "Nine stages with drag-and-drop ordering. Every stage change is logged and feeds a funnel dashboard." },
