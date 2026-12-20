@@ -225,6 +225,18 @@ export const projectDetails = {
       { label: "Kanban board", src: null, alt: "Kanban board with nine stages", caption: "Drag an application between the nine stages" },
       { label: "Funnel dashboard", src: "/images/job_application_tracker/job-tracker-2.png", alt: "Job application dashboard with reminders, application metrics, a funnel and weekly activity charts", caption: "Funnel built from the stage history log" },
       { label: "Sign-in", src: "/images/job_application_tracker/job-tracker-1.jpeg", alt: "Job Tracker sign-in page with email, Google and GitHub options", caption: "Email verification plus Google and GitHub sign-in" },
+      {
+        label: "Dashboard page in dark mode",
+        src: "/images/job_application_tracker/job-tracker-dashboard-darkmode.jpg",
+        alt: "Job Tracker dashboard page in dark mode",
+        caption: "Dashboard page in dark mode",
+      },
+      {
+        label: "Board page in dark mode",
+        src: "/images/job_application_tracker/job-tracker-board-darkmode.jpg",
+        alt: "Job Tracker board page in dark mode",
+        caption: "Board page in dark mode",
+      },
     ],
   },
   flavorfind: {
